@@ -40,6 +40,7 @@ app.use(cors({
     'http://localhost:5173',
     'http://localhost:4173',
     'https://downclassifier.app.tc1.airbase.sg',
+    'https://downclassifier.airbase.sandbox.gov.sg',
   ],
   credentials: true,
 }));
